@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden; /* prevent scrollbars */
+}
+#clip-polygon {
+  position: fixed;        /* stays in place even when scrolling */
+  top: 20px;              /* distance from the top edge */
+  left: 20px;             /* distance from the left edge */
+  padding: 10px 16px;     /* button padding */
+  background-color: #007bff; /* nice blue color */
+  color: white;           /* text color */
+  border: none;           /* no border */
+  border-radius: 6px;     /* slightly rounded corners */
+  font-size: 14px;        /* readable text */
+  font-family: sans-serif;
+  cursor: pointer;        /* pointer on hover */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2); /* subtle shadow */
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#clip-polygon:hover {
+  background-color: #0056b3; /* darker on hover */
+  transform: translateY(-1px); /* slight lift effect */
+}
+
+#clip-polygon:active {
+  transform: translateY(0); /* back to normal when clicked */
+}
